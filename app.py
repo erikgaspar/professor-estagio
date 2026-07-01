@@ -87,6 +87,10 @@ app.secret_key = "chave-super-secreta-123"  # você pode trocar por algo mais se
 def home():
     return redirect(url_for("login"))
 
+@app.route("/ultrapu")
+def ultrapu_landing():
+    return render_template("ultrapu.html")
+
 # Rota de chat com a OpenAI
 @app.route("/chat", methods=["POST"])
 def chat():
